@@ -1,3 +1,18 @@
+# 0.2.8
+
+## Web
+
+### Websites
+- **Device ids and request keys**: the device id and the keys that stop a request from being sent twice are made by the browser's secure random generator; a browser without one still gets a unique id of the same form.
+
+## Apps
+
+### Flutter
+- **Post-quantum connections**: without a client given by the app, the widgets' requests go through the system's network stack (URLSession on iOS and macOS, Cronet on Android), which offers post-quantum key exchange; where Cronet is not available, and on Windows, Linux and the web, requests are sent as before. A client given by the app is used as it is. The package needs Flutter 3.44 or later and Android `minSdk` 24.
+
+### All packages
+- **Version**: every other package is released as 0.2.8 too, with nothing else changed since 0.2.7.
+
 # 0.2.7
 
 ## Apps
