@@ -1,3 +1,14 @@
+# 0.2.10
+
+## Apps
+
+### Flutter
+- **Flutter 3.50.2**: the package is built and tested on Flutter 3.50.2 (Dart 3.14.2) and now requires it.
+- **Post-quantum key exchange**: on Dart 3.14, connections made by Dart's own network stack use post-quantum key exchange with servers that offer it, so requests on Windows and Linux, and on Android where Cronet is not available, are covered as well.
+
+### All packages
+- **Version**: every other package is released as 0.2.10 too, with nothing else changed since 0.2.8. Version 0.2.9 was tagged but never published.
+
 # 0.2.8
 
 ## Web
