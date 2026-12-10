@@ -1,0 +1,170 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ca.superroute",
+    "module": "swidget-android",
+    "version": "0.2.11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "ca.superroute",
+          "module": "sapp-ui-android",
+          "version": {
+            "requires": "0.2.5"
+          }
+        },
+        {
+          "group": "ca.superroute",
+          "module": "slocker-ui-android",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.10.01"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "swidget-android-0.2.11.aar",
+          "url": "swidget-android-0.2.11.aar",
+          "size": 122895,
+          "sha512": "06f25cc2b9d04a350f26a636d39e8536e8b1b194d2c53e964ad47e28293c999b8fd7554dca53a3fca61c409172e190a779062e0a9657f3bcef155f7eb2f08409",
+          "sha256": "7bf7f59ee2edb913c9c7535e7e0c7b0eef81da9b14c526d81252e8d94748e9b7",
+          "sha1": "97e5914260898a8c89985fd735a86e89795ecc50",
+          "md5": "535febf18c0ff2333a0863a87f4a92e5"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "ca.superroute",
+          "module": "sapp-ui-android",
+          "version": {
+            "requires": "0.2.5"
+          }
+        },
+        {
+          "group": "ca.superroute",
+          "module": "slocker-ui-android",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.10.01"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "swidget-android-0.2.11.aar",
+          "url": "swidget-android-0.2.11.aar",
+          "size": 122895,
+          "sha512": "06f25cc2b9d04a350f26a636d39e8536e8b1b194d2c53e964ad47e28293c999b8fd7554dca53a3fca61c409172e190a779062e0a9657f3bcef155f7eb2f08409",
+          "sha256": "7bf7f59ee2edb913c9c7535e7e0c7b0eef81da9b14c526d81252e8d94748e9b7",
+          "sha1": "97e5914260898a8c89985fd735a86e89795ecc50",
+          "md5": "535febf18c0ff2333a0863a87f4a92e5"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "swidget-android-0.2.11-sources.jar",
+          "url": "swidget-android-0.2.11-sources.jar",
+          "size": 18425,
+          "sha512": "a0d2c9fbc7ad74360b46d6c7433d03dec2a1c4bb2c8ed5e93bb8f2150936a3bca2703b479506f241dad473f4adcfc6c47591bfdbadee3930440d603587f3267d",
+          "sha256": "ba507c427385a88c60c25af0129737237c2351bfe52531998a2384420d0ba12d",
+          "sha1": "d900ba4ac710ef520492ee4243c14d3315a4d71f",
+          "md5": "e71c34ac118496d68e724dc720c6f3b6"
+        }
+      ]
+    }
+  ]
+}

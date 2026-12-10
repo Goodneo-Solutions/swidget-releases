@@ -1,3 +1,21 @@
+# 0.2.11
+
+## Web
+
+### Websites
+- **Remote help**: a new widget type puts a Help button on a client's website. A visitor writes an optional name and a first message and is in a conversation with the client's staff: messages both ways, a typing indicator, the names of the staff who join, files sent in the conversation and an End button. Messages travel over SuperRemote's post-quantum encrypted channel, and a copy of each is kept on the client's ticket, so the conversation continues through the server when the encrypted channel cannot be set up. Several staff members may be in one conversation.
+- **Leave a message**: when nobody can answer, or outside the service hours set on the widget, the button reads Leave a message and takes a name, a contact and the message.
+- **Signed-in visitors**: a page may pass the visitor's identity signed by its own server (`data-identity` or the `identity` setting); the request is then attached to that customer.
+- **Reloads**: a reload of the page continues the conversation in the same browser tab.
+- **Screen sharing**: when a staff member asks to see the screen, the visitor may choose Share my screen and pick a screen, window or tab in the browser's own dialog, or decline. A bar shows the whole time the screen is shared, with Stop sharing. Staff can see the screen and point on it but cannot operate it.
+- **Pointing**: the staff member's pointer and short-lived marks, with their name, are drawn on the page itself when the visitor shares this tab, and on a small preview in the panel otherwise.
+- **Voice**: either side may ask to talk by voice; it starts only when the other person accepts. The visitor can mute, unmute and end voice at any time. A refused or missing microphone is shown.
+- **Full control**: on macOS, Windows, Linux and Android, when the widget offers it, Allow full control shows the SuperRemote download for the device and an Open SuperRemote button that joins the conversation with a one-time code. SuperRemote shows the staff member's name and an End button while connected. Not offered on iPhone and iPad.
+- **Phones and older browsers**: what the browser cannot do is not offered; typing always works.
+
+### All packages
+- **Version**: every other package is released as 0.2.11 too, with nothing else changed since 0.2.10.
+
 # 0.2.10
 
 ## Apps

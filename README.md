@@ -32,6 +32,10 @@ The packages for React, React Native, Flutter, SwiftUI, Jetpack Compose, WPF and
 - **Shipping order** — as a guest (a code confirms the email or phone number, then payment and follow-up: cancel,
   label, the guest's shipments) or as a signed-in customer of the client.
 - **Pickup point** — choose one of the client's smart lockers or staffed pickup points; the choice goes to the page.
+- **Remote help** (websites) — a Help button: the visitor types with the client's staff over SuperRemote's
+  post-quantum channel, with a copy on the client's ticket, and sends files; Leave a message when nobody can answer.
+  On request the visitor shares the screen (staff point on it), talks by voice, or allows full control through the
+  SuperRemote app. `data-identity` / `identity` passes a visitor identity signed by the client's server.
 
 ## On a website
 

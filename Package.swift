@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SWidget",
-            url: "https://github.com/Goodneo-Solutions/swidget-releases/releases/download/0.2.10/SWidget.xcframework.zip",
-            checksum: "231b28bd4dd8b867c7097fef6c99ce2684e0759d2f4da4576cfa0e3fb22c5574"
+            url: "https://github.com/Goodneo-Solutions/swidget-releases/releases/download/0.2.11/SWidget.xcframework.zip",
+            checksum: "9adeb58517f709782ebcf3fdde56189169f19dc512597f26ff3c4f08578ef501"
         ),
         // A binary target cannot name dependencies: this empty target brings the kits into the product.
         .target(
