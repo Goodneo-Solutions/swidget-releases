@@ -1,3 +1,13 @@
+# 0.2.15
+
+## Web
+
+### Remote help
+- **Your screen in its own window**: while the visitor shares a screen other than the page itself, the shared screen with the staff member's pointer and marks is shown in a window of its own beside the panel. Drag its bar to move it, drag its corner or use Larger / Smaller to size it, show it at the largest size, or hide it and show it again from the panel.
+
+### All packages
+- **Version**: every other package is released as 0.2.15 too, with nothing else changed since 0.2.12. Versions 0.2.13 and 0.2.14 are skipped.
+
 # 0.2.12
 
 ## Web
