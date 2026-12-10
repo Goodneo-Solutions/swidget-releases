@@ -1,3 +1,15 @@
+# 0.2.12
+
+## Web
+
+### Remote help
+- **Share the screen at any time**: the visitor can share the screen without waiting to be asked, and screen sharing stays available beside full control.
+- **Full control joined**: once SuperRemote has joined with the code, the panel says so and offers a new code instead of the used link.
+- **Panel layout**: with many messages, the conversation no longer runs under the message box and its buttons.
+
+### All packages
+- **Version**: every other package is released as 0.2.12 too, with nothing else changed since 0.2.11.
+
 # 0.2.11
 
 ## Web
