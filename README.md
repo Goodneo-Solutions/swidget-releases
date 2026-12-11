@@ -32,8 +32,8 @@ The packages for React, React Native, Flutter, SwiftUI, Jetpack Compose, WPF and
 - **Shipping order** — as a guest (a code confirms the email or phone number, then payment and follow-up: cancel,
   label, the guest's shipments) or as a signed-in customer of the client.
 - **Pickup point** — choose one of the client's smart lockers or staffed pickup points; the choice goes to the page.
-- **Remote help** (websites) — a Help button: the visitor types with the client's staff over SuperRemote's
-  post-quantum channel, with a copy on the client's ticket, and sends files; Leave a message when nobody can answer.
+- **Remote help** (websites) — a Help button: the visitor types with the client's staff over sAssist's end-to-end
+  encrypted, post-quantum channel, with a copy on the client's ticket, and sends files; Leave a message when nobody can answer.
   On request the visitor shares the screen (staff point on it), talks by voice, or allows full control through the
   SuperRemote app. `data-identity` / `identity` passes a visitor identity signed by the client's server.
 
@@ -140,7 +140,7 @@ is in the file's banner and in `window.sWidget.version`.
 | Folder | What |
 |---|---|
 | `web/` | `@superrouteca/swidget`: the source (`src/`), its jsdom tests (`test/`) and the build (`build.mjs`) |
-| `tools/release/build-web.sh` | builds `swidget.js`, `swidget.esm.js` and `SHA256SUMS` for a release |
+| `tools/release/build-web.sh` | builds `swidget.js`, `swidget.esm.js`, `sassist_core_bg.wasm` and `SHA256SUMS` for a release |
 | `swift/` | the Swift package `SWidget` (SwiftUI) and its tests |
 | `kotlin/` | `ca.superroute:swidget-android` (Jetpack Compose) and its Robolectric tests |
 | `dotnet/` | `Superroute.SWidget`, `.Wpf`, `.WinForms` and their xunit tests |
@@ -153,7 +153,7 @@ is in the file's banner and in `window.sWidget.version`.
 | `SWIDGET-SPEC.md` | the contract every platform follows: configuration, transports, events, error codes |
 
 ```sh
-cd web && npm ci && npm test && npm run build      # dist/swidget.js, dist/swidget.esm.js
+cd web && npm ci && npm test && npm run build      # dist/swidget.js, dist/swidget.esm.js, dist/sassist_core_bg.wasm
 tools/release/build-web.sh out/                    # the release files with their checksums
 ```
 

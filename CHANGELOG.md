@@ -1,3 +1,16 @@
+# 0.2.16
+
+## Web
+
+### Remote help
+- **On sAssist**: the conversation, the encrypted channel, screen sharing and voice now come from sAssist, Superroute's live help kit. The Help button, the panel, the unread count, the shared screen's window, the designer preview, the settings and the events stay as they were, and a page with today's snippet needs no change. A conversation open in a tab before the update goes on after a reload.
+- **Screen sharing for every staff member**: the shared screen is sent in a format every staff member in the conversation can show (VP9, VP8 or H.264), also staff on an iPhone or iPad, and the choice follows as staff join and leave.
+- **Declining a screen request**: the staff member is told that the visitor declined.
+- **Hosting**: the encrypted channel's component is a file of its own, `sassist_core_bg.wasm`, served beside `swidget.js`. SuperRemote's browser library is no longer loaded; full control still goes through the SuperRemote app with a one-time code.
+
+### All packages
+- **Version**: every other package is released as 0.2.16 too, with nothing else changed since 0.2.15.
+
 # 0.2.15
 
 ## Web
